@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Autoevaluación Interactiva | Conocimientos sobre la Ciudad de Singapur</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header class="encabezado-sitio">
+    <nav class="navegacion-principal" aria-label="Navegación principal del sitio">
+      <a href="index.html" class="marca-sitio">
+        <span class="icono-bandera">🇸🇬</span>
+        <span>Singapur Global</span>
+      </a>
+      <ul class="lista-navegacion">
+        <li><a href="index.html" class="enlace-navegacion">Inicio</a></li>
+        <li><a href="galeria.html" class="enlace-navegacion">Galería Multimedia</a></li>
+        <li><a href="evaluacion.html" class="enlace-navegacion activo">Autoevaluación</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contenedor-principal">
+
+    <section class="seccion-hero">
+      <h1>Evaluación de Conocimientos: Singapur</h1>
+      <p class="subtitulo-hero">
+        Comprueba tu comprensión sobre la geografía, economía, cultura y símbolos de la capital singapurense. Selecciona la opción correcta en cada uno de los 5 reactivos y obtén tu retroalimentación inmediata.
+      </p>
+    </section>
+
+    <section class="seccion-bloque">
+      <h2 class="titulo-seccion">Cuestionario de 5 Preguntas de Opción Múltiple</h2>
+      <p class="texto-descripcion">
+        Responda cada una de las interrogantes seleccionando una única opción. Al pulsar el botón «Calificar Evaluación», el sistema procesará en tiempo real el porcentaje de aciertos y destacará las respuestas correctas.
+      </p>
+
+      <form id="formulario-quiz" class="formulario-evaluacion" novalidate>
+
+        <!-- Pregunta 1 -->
+        <fieldset class="item-pregunta" id="pregunta-contenedor-1">
+          <legend class="enunciado-pregunta">1. ¿En qué región geográfica del continente asiático se encuentra ubicada la Ciudad de Singapur?</legend>
+          <div class="opciones-grupo">
+            <label class="etiqueta-opcion">
+              <input type="radio" name="p1" value="a" required>
+              <span>A) Asia Oriental</span>
+            </label>
+            <label class="etiqueta-opcion">
+              <input type="radio" name="p1" value="b">
+              <span>B) Sudeste Asiático</span>
+            </label>
+            <label class="etiqueta-opcion">
+              <input type="radio" name="p1" value="c">
+              <span>C) Asia Central</span>
+            </label>
+            <label class="etiqueta-opcion">
+              <input type="radio" name="p1" value="d">
+              <span>D) Asia Meridional</span>
+            </label>
+          </div>
+          <div class="mensaje-retroalimentacion" id="retro-1" aria-live="polite"></div>
+        </fieldset>
+
+        <!-- Pregunta 2 -->
+        <fieldset class="item-pregunta" id="pregunta-contenedor-2">
+          <legend class="enunciado-pregunta">2. ¿Cuál es la denominación oficial de la moneda de curso legal en Singapur?</legend>
+          <div class="opciones-grupo">
+            <label class="etiqueta-opcion">
+              <input type="radio" name="p2" value="a" required>
+              <span>A) Ringgit malayo (MYR)</span>
+            </label>
+            <label class="etiqueta-opcion">
+              <input type="radio" name="p2" value="b">
+              <span>B) Dólar de Singapur (SGD)</span>
+            </label>
+            <label class="etiqueta-opcion">
+              <input type="radio" name="p2" value="c">
+              <span>C) Dólar de Hong Kong (HKD)</span>
+            </label>
+            <label class="etiqueta-opcion">
+              <input type="radio" name="p2" value="d">
+              <span>D) Baht tailandés (THB)</span>
+            </label>
+          </div>
+          <div class="mensaje-retroalimentacion" id="retro-2" aria-live="polite"></div>
+        </fieldset>
+
+        <!-- Pregunta 3 -->
+        <fieldset class="item-pregunta" id="pregunta-contenedor-3">
+          <legend class="enunciado-pregunta">3. ¿Cuál es el dominio de nivel superior geográfico (.ccTLD) asignado en internet a Singapur?</legend>
+          <div class="opciones-grupo">
+            <label class="etiqueta-opcion">
+              <input type="radio" name="p3" value="a" required>
+              <span>A) .si</span>
+            </label>
+            <label class="etiqueta-opcion">
+              <input type="radio" name="p3" value="b">
+              <span>B) .sp</span>
+            </label>
+            <label class="etiqueta-opcion">
+              <input type="radio" name="p3" value="c">
+              <span>C) .sg</span>
+            </label>
+            <label class="etiqueta-opcion">
+              <input type="radio" name="p3" value="d">
+              <span>D) .sn</span>
+            </label>
+          </div>
+          <div class="mensaje-retroalimentacion" id="retro-3" aria-live="polite"></div>
+        </fieldset>
+
+        <!-- Pregunta 4 -->
+        <fieldset class="item-pregunta" id="pregunta-contenedor-4">
+          <legend class="enunciado-pregunta">4. ¿A qué huso horario oficial se rige la Ciudad de Singapur según el estándar internacional?</legend>
+          <div class="opciones-grupo">
+            <label class="etiqueta-opcion">
+              <input type="radio" name="p4" value="a" required>
+              <span>A) UTC+5</span>
+            </label>
+            <label class="etiqueta-opcion">
+              <input type="radio" name="p4" value="b">
+              <span>B) UTC+8 (Hora Estándar de Singapur, SGT)</span>
+            </label>
+            <label class="etiqueta-opcion">
+              <input type="radio" name="p4" value="c">
+              <span>C) UTC+10</span>
+            </label>
+            <label class="etiqueta-opcion">
+              <input type="radio" name="p4" value="d">
+              <span>D) UTC+0 (Tiempo Universal Coordinado)</span>
+            </label>
+          </div>
+          <div class="mensaje-retroalimentacion" id="retro-4" aria-live="polite"></div>
+        </fieldset>
+
+        <!-- Pregunta 5 -->
+        <fieldset class="item-pregunta" id="pregunta-contenedor-5">
+          <legend class="enunciado-pregunta">5. ¿Cuál es la figura emblemática que simboliza la fundación y origen pesquero de Singapur?</legend>
+          <div class="opciones-grupo">
+            <label class="etiqueta-opcion">
+              <input type="radio" name="p5" value="a" required>
+              <span>A) El Dragón Celestial de Jade</span>
+            </label>
+            <label class="etiqueta-opcion">
+              <input type="radio" name="p5" value="b">
+              <span>B) El Garuda Indonés</span>
+            </label>
+            <label class="etiqueta-opcion">
+              <input type="radio" name="p5" value="c">
+              <span>C) El Merlion (cabeza de león y cuerpo de pez)</span>
+            </label>
+            <label class="etiqueta-opcion">
+              <input type="radio" name="p5" value="d">
+              <span>D) El Fénix Escarlata</span>
+            </label>
+          </div>
+          <div class="mensaje-retroalimentacion" id="retro-5" aria-live="polite"></div>
+        </fieldset>
+
+        <div class="contenedor-acciones-quiz">
+          <button type="submit" class="boton-principal">Calificar Evaluación</button>
+          <button type="button" id="boton-reiniciar" class="boton-secundario">Reiniciar Cuestionario</button>
+        </div>
+
+      </form>
+
+      <!-- Panel de Resultado Dinámico -->
+      <section id="panel-resultado" class="panel-resultado" aria-live="polite">
+        <h3 id="resultado-titulo" class="titulo-resultado"></h3>
+        <p id="resultado-puntaje" class="puntaje-resultado"></p>
+        <p id="resultado-mensaje" class="descripcion-resultado"></p>
+      </section>
+
+    </section>
+
+  </main>
+
+  <footer class="pie-sitio">
+    <div class="contenido-pie">
+      <div class="fila-pie">
+        <div>
+          <h3>Singapur: Capital de Vanguardia en Asia</h3>
+          <p class="texto-pie">Portal educativo sobre el desarrollo urbano, demografía y cultura de la República de Singapur.</p>
+        </div>
+        <div>
+          <p class="texto-pie">Materia: Plataformas Web | Proyecto Frontend</p>
+        </div>
+      </div>
+      <div class="creditos-pie">
+        <p>&copy; 2026 Portal Informativo de Singapur. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
